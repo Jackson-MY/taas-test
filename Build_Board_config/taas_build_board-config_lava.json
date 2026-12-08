@@ -1,14 +1,14 @@
 [
 	{
-		"board": "CQ2390M",
+		"board": "",
 		"testPlan": {
-			"contentFile": "Build_Board_config/JobYamls/job_shikra-TDC0000359L8.yaml"
+			"contentFile": ""
 		}
 	},
 	{
-		"board": "QCS8275",
+		"board": "",
 		"testPlan": {
-			"contentFile": "Build_Board_config/JobYamls/job_QCS8275.yaml"
+			"contentFile": ""
 		}
 	}
 ]
