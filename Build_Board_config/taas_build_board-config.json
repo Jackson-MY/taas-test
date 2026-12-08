@@ -1,0 +1,65 @@
+[{
+  "board": "SC8480XP",
+  "build": {
+    "url": "https://qli-prod-artifacts.qualcomm.com/qcom-prd-gh-artifacts/qualcomm-linux/qcom-deb-images/38265843000-1/trixie-flash-emmc.tar.gz",
+    "storageType": "Spinor__nvme",
+    "storageLayout": "Auto",
+    "productFlavor": "default__qcom_server",
+    "binaryType": "Auto",
+    "pathToContentXML":"flash_glymur-crd_nvme\\spinor"
+  },
+  "testPlan": {
+    "name": "test-taas",
+    "framework": "LAVA",
+    "content": "test-taas"
+  }
+},
+{
+  "board": "QCS9075M",
+  "build": {
+    "url": "https://qli-prod-artifacts.qualcomm.com/qli-prd-lecore-gh-artifacts/qualcomm-linux/qcom-distro-images/37898255527-1/qcom-ubuntu-iot-resolute-desktop-canonical.images.tar.gz",
+    "storageType": "UFS",
+    "storageLayout": "Auto",
+    "productFlavor": "Auto",
+    "binaryType": "Auto",
+    "pathToContentXML": "qcom-ubuntu-iot-resolute-desktop-canonical.images\\iq-9075-evk\\ufs"
+  },
+  "testPlan": {
+    "name": "test-taas",
+    "framework": "LAVA",
+    "content": "test-taas"
+  }
+},
+{
+  "board": "QCS8275",
+  "build": {
+    "url": "https://qli-prod-artifacts.qualcomm.com/qli-prd-lecore-gh-artifacts/qualcomm-linux/qcom-distro-images/37898255527-1/qcom-ubuntu-iot-resolute-desktop-canonical.images.tar.gz",
+    "storageType": "UFS",
+    "storageLayout": "Auto",
+    "productFlavor": "Auto",
+    "binaryType": "Auto",
+    "pathToContentXML": "qcom-ubuntu-iot-resolute-desktop-canonical.images\\iq-8275-evk\\ufs"
+  },
+  "testPlan": {
+    "name": "test-taas",
+    "framework": "LAVA",
+    "content": "test-taas"
+  }
+},
+{
+  "board": "qcs6490-rb3gen2",
+  "build": {
+    "url": "https://qli-prod-artifacts.qualcomm.com/qli-prd-lecore-gh-artifacts/qualcomm-linux/qcom-distro-images/37898255527-1/qcom-ubuntu-iot-resolute-desktop-canonical.images.tar.gz",
+    "storageType": "UFS",
+    "storageLayout": "Auto",
+    "productFlavor": "Auto",
+    "binaryType": "Auto",
+    "pathToContentXML": "qcom-ubuntu-iot-resolute-desktop-canonical.images\\qcs6490-rb3gen2-vision-kit\\ufs"
+  },
+  "testPlan": {
+    "name": "test-taas",
+    "framework": "LAVA",
+    "content": "test-taas"
+  }
+}
+]
